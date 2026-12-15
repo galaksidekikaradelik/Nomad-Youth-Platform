@@ -1,0 +1,46 @@
+:root {
+  --tint-blue:   linear-gradient(145deg, #eef7ff, #f5faff);
+  --tint-yellow: linear-gradient(145deg, #fff9e7, #fffaf1);
+  --tint-green:  linear-gradient(145deg, #eefbef, #f5fcf5);
+  --tint-orange: linear-gradient(145deg, #fff4e9, #fff8f1);
+
+  --card-border:        rgba(36, 63, 96, 0.08);
+  --card-border-hover:  rgba(36, 63, 96, 0.13);
+  --card-shadow-hover:  0 16px 35px rgba(36, 63, 96, 0.08);
+  --hover-tint:         rgba(36, 63, 96, 0.035);
+
+  --surface-gradient:   linear-gradient(145deg, #fff, #fbfcff);
+  --icon-tile-bg:       linear-gradient(145deg, #f8faff, #eff4fb);
+  --icon-tile-bg-hover: linear-gradient(145deg, #eef4fb, #e8f0fa);
+
+  --gold-chip-bg:       linear-gradient(145deg, #fff8dc, #fff3c0);
+  --gold-chip-border:   rgba(222, 177, 34, 0.15);
+  --gold-chip-number:   #c69a17;
+
+  --btn-solid-bg:   var(--brand-900);
+  --btn-solid-text: #fff;
+
+  --surface-inverse: var(--brand-900);
+}
+
+[data-theme="dark"] {
+  --tint-blue:   linear-gradient(145deg, #1d2b45, #1a2740);
+  --tint-yellow: linear-gradient(145deg, #2e2a1c, #262319);
+  --tint-green:  linear-gradient(145deg, #1b2f2b, #182822);
+  --tint-orange: linear-gradient(145deg, #33281d, #2a2119);
+
+  --card-border:        rgba(255, 255, 255, 0.08);
+  --card-border-hover:  rgba(255, 255, 255, 0.16);
+  --card-shadow-hover:  0 16px 35px rgba(0, 0, 0, 0.35);
+  --hover-tint:         rgba(255, 255, 255, 0.05);
+
+  --surface-gradient:   linear-gradient(145deg, #1a2236, #1d2640);
+  --icon-tile-bg:       var(--neutral-100);
+  --icon-tile-bg-hover: var(--neutral-200);
+
+  --gold-chip-bg:       rgba(255, 195, 0, 0.12);
+  --gold-chip-border:   rgba(255, 195, 0, 0.3);
+  --gold-chip-number:   #ffc300;
+
+  --btn-solid-bg: var(--brand-600);
+}

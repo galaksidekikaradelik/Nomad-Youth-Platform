@@ -1,0 +1,326 @@
+[
+  {
+    "url": "https://www.nomadyouth.com.az/",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az--2026_10_27_08_42_29.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az--2026_10_27_08_42_29.report.json",
+    "summary": {
+      "performance": 0.65,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az--2026_10_27_08_43_01.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az--2026_10_27_08_43_01.report.json",
+    "summary": {
+      "performance": 0.56,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/opportunities",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-opportunities-2026_10_27_08_43_27.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-opportunities-2026_10_27_08_43_27.report.json",
+    "summary": {
+      "performance": 0.5,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/opportunities",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-opportunities-2026_10_27_08_44_21.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-opportunities-2026_10_27_08_44_21.report.json",
+    "summary": {
+      "performance": 0.55,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/partnerships",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-partnerships-2026_10_27_08_45_29.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-partnerships-2026_10_27_08_45_29.report.json",
+    "summary": {
+      "performance": 0.57,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/partnerships",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-partnerships-2026_10_27_08_45_51.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-partnerships-2026_10_27_08_45_51.report.json",
+    "summary": {
+      "performance": 0.59,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/about",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-about-2026_10_27_08_46_22.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-about-2026_10_27_08_46_22.report.json",
+    "summary": {
+      "performance": 0.68,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/about",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-about-2026_10_27_08_46_41.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-about-2026_10_27_08_46_41.report.json",
+    "summary": {
+      "performance": 0.58,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/contact",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-contact-2026_10_27_08_46_58.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-contact-2026_10_27_08_46_58.report.json",
+    "summary": {
+      "performance": 0.69,
+      "accessibility": 0.92,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/contact",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-contact-2026_10_27_08_47_13.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-contact-2026_10_27_08_47_13.report.json",
+    "summary": {
+      "performance": 0.6,
+      "accessibility": 0.92,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/faq",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-faq-2026_10_27_08_47_43.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-faq-2026_10_27_08_47_43.report.json",
+    "summary": {
+      "performance": 0.62,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/faq",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-faq-2026_10_27_08_47_57.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-faq-2026_10_27_08_47_57.report.json",
+    "summary": {
+      "performance": 0.63,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/services",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-services-2026_10_27_08_48_26.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-services-2026_10_27_08_48_26.report.json",
+    "summary": {
+      "performance": 0.57,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/services",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-services-2026_10_27_08_48_41.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-services-2026_10_27_08_48_41.report.json",
+    "summary": {
+      "performance": 0.58,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/login",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-login-2026_10_27_08_49_11.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-login-2026_10_27_08_49_11.report.json",
+    "summary": {
+      "performance": 0.68,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/login",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-login-2026_10_27_08_49_26.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-login-2026_10_27_08_49_26.report.json",
+    "summary": {
+      "performance": 0.59,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/register",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-register-2026_10_27_08_49_55.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-register-2026_10_27_08_49_55.report.json",
+    "summary": {
+      "performance": 0.64,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/register",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-register-2026_10_27_08_50_25.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-register-2026_10_27_08_50_25.report.json",
+    "summary": {
+      "performance": 0.6,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az--2026_10_27_08_42_46.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az--2026_10_27_08_42_46.report.json",
+    "summary": {
+      "performance": 0.61,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/opportunities",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-opportunities-2026_10_27_08_44_48.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-opportunities-2026_10_27_08_44_48.report.json",
+    "summary": {
+      "performance": 0.53,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/partnerships",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-partnerships-2026_10_27_08_45_14.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-partnerships-2026_10_27_08_45_14.report.json",
+    "summary": {
+      "performance": 0.58,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/about",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-about-2026_10_27_08_46_06.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-about-2026_10_27_08_46_06.report.json",
+    "summary": {
+      "performance": 0.61,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/contact",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-contact-2026_10_27_08_47_28.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-contact-2026_10_27_08_47_28.report.json",
+    "summary": {
+      "performance": 0.67,
+      "accessibility": 0.92,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/faq",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-faq-2026_10_27_08_48_11.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-faq-2026_10_27_08_48_11.report.json",
+    "summary": {
+      "performance": 0.62,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/services",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-services-2026_10_27_08_48_56.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-services-2026_10_27_08_48_56.report.json",
+    "summary": {
+      "performance": 0.64,
+      "accessibility": 0.95,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/login",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-login-2026_10_27_08_49_41.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-login-2026_10_27_08_49_41.report.json",
+    "summary": {
+      "performance": 0.65,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "https://www.nomadyouth.com.az/register",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-register-2026_10_27_08_50_10.report.html",
+    "jsonPath": "C:\\Users\\User\\Nomad\\lighthouse-reports\\www_nomadyouth_com_az-register-2026_10_27_08_50_10.report.json",
+    "summary": {
+      "performance": 0.61,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  }
+]

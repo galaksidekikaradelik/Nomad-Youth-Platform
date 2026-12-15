@@ -1,3 +1,4 @@
+
 import { useEffect } from "react";
 import { BrowserRouter, useLocation } from "react-router-dom";
 
@@ -10,6 +11,7 @@ import { ApplicationStatusProvider } from "./context/ApplicationStatusProvider";
 import AppRoutes from "./routes/AppRoutes";
 import ScrollToTop from "./components/ScrollToTop";
 import SEOManager from "./components/SEOManager";
+import Snowfall from "./components/SnowFall";
 
 import {
   initAnalytics,
@@ -22,9 +24,7 @@ function AnalyticsTracker() {
   const location = useLocation();
 
   useEffect(() => {
-    trackPageView(
-      location.pathname + location.search
-    );
+    trackPageView(location.pathname + location.search);
   }, [location.pathname, location.search]);
 
   return null;
@@ -45,6 +45,9 @@ function App() {
                 <SEOManager />
                 <AnalyticsTracker />
                 <ScrollToTop />
+
+                <Snowfall />
+
                 <AppRoutes />
               </BrowserRouter>
             </ApplicationStatusProvider>

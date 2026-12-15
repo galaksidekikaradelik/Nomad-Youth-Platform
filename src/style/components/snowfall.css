@@ -1,0 +1,112 @@
+
+/* =========================================
+   NOMAD YOUTH SNOWFALL
+========================================= */
+
+.ny-snowfall {
+  position: fixed;
+  inset: 0;
+
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+
+  overflow: hidden;
+  pointer-events: none;
+
+  z-index: 99999;
+
+  /* LIGHT THEME */
+  --snow-color: #3985d8;
+}
+
+/* =========================================
+   DARK THEME
+========================================= */
+
+html[data-theme="dark"] .ny-snowfall {
+  --snow-color: #ffffff;
+}
+
+/* =========================================
+   SNOWFLAKES
+========================================= */
+
+.ny-snowflake {
+  position: absolute;
+  top: -15px;
+
+  display: block;
+  border-radius: 50%;
+
+  background-color: var(--snow-color);
+  box-shadow:
+    0 0 5px var(--snow-glow),
+    0 0 10px var(--snow-glow);
+
+  animation: ny-snow-fall linear infinite;
+
+  will-change: transform;
+}
+
+/* =========================================
+   SNOW ANIMATION
+========================================= */
+
+@keyframes ny-snow-fall {
+  0% {
+    transform: translate3d(0, -5vh, 0);
+  }
+
+  25% {
+    transform: translate3d(
+      calc(var(--snow-drift) * 0.3),
+      25vh,
+      0
+    );
+  }
+
+  50% {
+    transform: translate3d(
+      calc(var(--snow-drift) * -0.2),
+      55vh,
+      0
+    );
+  }
+
+  75% {
+    transform: translate3d(
+      calc(var(--snow-drift) * 0.6),
+      80vh,
+      0
+    );
+  }
+
+  100% {
+    transform: translate3d(
+      var(--snow-drift),
+      110vh,
+      0
+    );
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .ny-snowflake {
+    box-shadow: 0 0 5px var(--snow-glow);
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ny-snowfall {
+    display: none;
+  }
+}
